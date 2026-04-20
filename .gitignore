@@ -1,0 +1,37 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments (IMPORTANT)
+.venv/
+venv/
+env/
+
+# Env files
+.env
+.env.*
+
+# Flutter / Dart
+.dart_tool/
+.pub/
+build/
+
+# Android / iOS
+.gradle/
+**/local.properties
+**/Pods/
+**/DerivedData/
+
+# Node
+node_modules/
