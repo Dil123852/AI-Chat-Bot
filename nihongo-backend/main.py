@@ -16,7 +16,7 @@ from groq import Groq
 
 # ─── CONFIG ───────────────────────────────────────────
 SUPABASE_URL  = os.getenv("SUPABASE_URL")
-SUPABASE_KEY  = os.getenv("SUPABASE_KEY")
+SUPABASE_KEY  = os.getenv("SUPABASE_KEY") or os.getenv("SUPABASE_ANON_KEY")
 GROQ_API_KEY  = os.getenv("GROQ_API_KEY")
 TOP_K         = 5
 # ──────────────────────────────────────────────────────
